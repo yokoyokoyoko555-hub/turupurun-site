@@ -551,6 +551,15 @@ main {
             </ul>
           </div>
         </div>
+
+        <div class="row">
+          <div class="row-label" id="label-food">飲食店事業</div>
+          <div class="row-body">
+            <ul class="level-1">
+              <li><span id="food-cafe-label">カフェ運営</span>　<a class="inline-link" id="food-renachi" href="https://renachi.com/" target="_blank" rel="noopener noreferrer">Renachi</a></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -587,6 +596,7 @@ main {
             <ul class="level-1">
               <li id="company-business-1">■トレーディングカード事業</li>
               <li id="company-business-2">■システム開発事業</li>
+              <li id="company-business-food">■飲食店事業</li>
               <li id="company-business-3">■経営コンサルティング</li>
             </ul>
           </div>
@@ -751,6 +761,9 @@ const translations = {
     systemMasterboyLabel: "カドショ運営システム",
     systemMasterboy: "マスターボーイ",
     systemImailuka: "受注管理システム　イマイルカ",
+    labelFood: "飲食店事業",
+    foodCafeLabel: "カフェ運営",
+    foodRenachi: "Renachi",
     sectionCompanyTitle: "会社概要",
     companyNameLabel: "社名",
     companyNameValue: "株式会社ツルプルン",
@@ -767,6 +780,7 @@ const translations = {
     companyBusinessLabel: "事業内容",
     companyBusiness1: "■トレーディングカード事業",
     companyBusiness2: "■システム開発事業",
+    companyBusinessFood: "■飲食店事業",
     companyBusiness3: "■経営コンサルティング",
     sectionContactTitle: "お問合せ",
     labelCategory: "カテゴリ",
@@ -813,6 +827,9 @@ const translations = {
     systemMasterboyLabel: "Card Shop Operations System",
     systemMasterboy: "Mistarboy",
     systemImailuka: "Order Management System IMAIRUKA",
+    labelFood: "Restaurant Business",
+    foodCafeLabel: "Cafe Operations",
+    foodRenachi: "Renachi",
     sectionCompanyTitle: "Company",
     companyNameLabel: "Company Name",
     companyNameValue: "K.K. TURUPURUN",
@@ -829,6 +846,7 @@ const translations = {
     companyBusinessLabel: "Business",
     companyBusiness1: "■Trading Card Business",
     companyBusiness2: "■System Development Business",
+    companyBusinessFood: "■Restaurant Business",
     companyBusiness3: "■Consulting Service",
     sectionContactTitle: "Contact",
     labelCategory: "Category",
@@ -890,6 +908,9 @@ function applyLanguage(lang) {
   setText("system-masterboy-label", t.systemMasterboyLabel);
   setText("system-masterboy", t.systemMasterboy);
   setText("system-imailuka", t.systemImailuka);
+  setText("label-food", t.labelFood);
+  setText("food-cafe-label", t.foodCafeLabel);
+  setText("food-renachi", t.foodRenachi);
   setText("section-company-title", t.sectionCompanyTitle);
   setText("company-name-label", t.companyNameLabel);
   setText("company-name-value", t.companyNameValue);
@@ -906,6 +927,7 @@ function applyLanguage(lang) {
   setText("company-business-label", t.companyBusinessLabel);
   setText("company-business-1", t.companyBusiness1);
   setText("company-business-2", t.companyBusiness2);
+  setText("company-business-food", t.companyBusinessFood);
   setText("company-business-3", t.companyBusiness3);
   setText("section-contact-title", t.sectionContactTitle);
   setText("label-category", t.labelCategory);
